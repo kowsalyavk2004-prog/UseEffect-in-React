@@ -1,0 +1,23 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+  border: 1px solid ;
+  width: 300px;
+}
+p{
+  padding: 10px;
+
+}
+.count{
+  border: 1px solid ;
+  text-align: center;
+  padding: 10px;
+}
+button{
+  background-color: aqua;
+  border: none;
+  padding: 8px;
+}
